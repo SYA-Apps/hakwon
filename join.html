@@ -6,7 +6,7 @@
     https://sya-apps.github.io/hakwon/join.html?code=XXXXXXXX          📱 안드로이드 앱으로
     https://sya-apps.github.io/hakwon/join.html?code=XXXXXXXX&to=web   🌐 웹으로
 
-  안드로이드 → intent://join?join=… 로 앱을 연다(없으면 웹 — 스토어 전). 아이폰·PC·to=web → 웹 ./?join=XXXXXXXX
+  안드로이드 → intent://join?join=… 로 앱을 연다(없으면 스토어). 아이폰 → 앱(hakwon://, 없으면 App Store). PC·to=web → 웹 ./?join=XXXXXXXX
   🚨 템플릿과 한 곳 다르다: 웹으로 보낼 때 ?code= 가 아니라 **?join=** 이다. Supabase 가 웹 주소의
      ?code= 를 로그인 되돌아오기로 읽어 교환하려 든다(InviteLink.webParam — 시험이 둘을 맞춰 본다).
   📌 스토어에 올리면 APP.store 에 플레이스토어 주소를 넣는다(docs/출시-체크리스트.md).
@@ -16,10 +16,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>학원지니 초대</title>
-  <meta name="description" content="누르면 바로 받아요 · 안드로이드는 앱으로, 아이폰·PC는 웹으로">
+  <meta name="description" content="누르면 바로 받아요 · 폰은 앱으로, 컴퓨터는 웹으로">
   <meta property="og:type" content="website">
   <meta property="og:title" content="학원지니 초대">
-  <meta property="og:description" content="아이 시간표를 같이 봐요. 누르면 바로 열려요 · 안드로이드는 앱으로, 아이폰·PC는 웹으로">
+  <meta property="og:description" content="아이 시간표를 같이 봐요. 누르면 바로 열려요 · 폰은 앱으로, 컴퓨터는 웹으로">
   <meta property="og:image" content="https://sya-apps.github.io/hakwon/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
